@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Useless site</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div id="background-anim">
+        <div class="background-bugs" style="top: 39vh;left:  7vw;"></div>
+        <div class="background-bugs" style="top: 50vh;left: 60vw;"></div>
+        <div class="background-bugs" style="top: 15vh;left: 37vw;"></div>
+        <div class="background-bugs" style="top: 24vh;left: 57vw;"></div>
+        <div class="background-bugs" style="top: 67vh;left: 35vw;"></div>
+        <div class="background-bugs" style="top: 13vh;left: 80vw;"></div>
+        <div class="background-bugs" style="top: 72vh;left: 90vw;"></div>
+        <div class="background-bugs" style="top:  5vh;left: 26vw;"></div>
+        <div class="background-bugs" style="top: 99vh;left: 59vw;"></div>
+        <div class="background-bugs" style="top: 79vh;left:  5vw;"></div>
+    </div>
+    <header>
+        <h1>DE|MO</h1>
+        <h1><a href="#about">О странице</a></h1>
+        <div class="drop-box-holder">
+            <h1><a href="#drop-menu">Выпадающий список</a></h1>
+            <ul class="drop-box-menu">
+                <li><h2><a href="#about">Секция 1</a></h2></li>
+                <li><h2><a href="#drop-menu">Секция 2</a></h2></li>
+                <li><h2><a class="dark-mode-toggle" href="#dark-theme-info">Секция 3</a></h2></li>
+            </ul>
+        </div>
+        <h1><a class="dark-mode-toggle" href="#dark-theme-info">День/ночь</a></h1>
+    </header>
+    <div id="sandbox">
+        <!--Базовая инфа-->
+        <section class="content-holder content-case content-anchor" id="about">
+            <h1>DE|MO</h1>
+            <h2># Основная информация о странице</h2>
+        </section>
+        <section class="content-holder image-holder" style="max-width: 10%">
+            <img src="resources/duke5rub.png" alt="Дюк 10 рублей закинул">
+        </section>
+        <section class="content-holder content-case text-holder">
+            <h3>
+                Эта страница является демонстрацией моих навыков в веб технологиях, особо интересного здесь
+                нет невероятно интересных решений, просто множество набросков понравившихся мне фичь и вещей, которые
+                я смог реализовать. Фронт для меня тяжело, чувства вкуса у меня нулевое, мне кроме IDEA больше ничего и
+                и не нужно, не умею в красоту.
+            </h3>
+            <br/>
+            <h3>
+                Девиз всей страницы "СМЛ". Больший упор сделал в css, но иногда что-то с js делаю.
+            </h3>
+            <br/>
+            <h3>
+                Старался дробить его на файлы, для каждой фичи.
+            </h3>
+        </section>
+        <!--Выпадашка-->
+        <section class="content-holder content-case content-anchor" id="drop-menu">
+            <h1>Выпадающее меню</h1>
+            <h2># Зачем и для чего</h2>
+        </section>
+        <section class="content-holder content-case" style="width: 100%;">
+            <h3>
+                Навигация по сайту/странице неотъемлемая часть таковой. Она встречает пользователя, сразу формирует
+                понимание пользователя о наполнении, но всю информацию о сайте в него не засунуть. В связи с этим
+                можно объединить в определенную группу и временно скрыть.
+            </h3>
+        </section>
+        <section class="content-holder invisible-text" id="sin-move" style="width: 100%; height: 55vh; align-content: center;">
+            <h1>
+                В данной области можно удобно понаблюдать за жуками
+            </h1>
+        </section>
+        <!--Темная тема-->
+        <section class="dark-mode-toggle content-holder content-case content-anchor" id="dark-theme-info">
+            <h1>Смена темы</h1>
+            <h2># Ночной и дневной режим</h2>
+        </section>
+        <section class="content-holder content-case" style="width: 100%;">
+            <h3>Просто смена темы по клику, можно привязать к теме браузера, но мне показалось это излишнем. Так как js разростется до больших размеров</h3>
+        </section>
+    </div>
+    <footer>
+        <h4>Web development work for the 3rd semester.</h4>
+        <h4>Created by s1pepega. 2026</h4>
+        <h4>Someone useless page.</h4>
+    </footer>
+    <script src="main.js"></script>
+</body>
+</html>

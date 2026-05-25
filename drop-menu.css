@@ -1,0 +1,26 @@
+/*  Работа с выпадающим меню    */
+.drop-box-holder{
+    position: relative;
+    background: inherit;
+}
+.drop-box-menu{
+    background: inherit;
+    position: absolute;
+    z-index: 11;
+    padding: 0;
+    width: 100%;
+
+    transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+    visibility: hidden;
+    opacity: 0;
+}
+.drop-box-menu *{
+    display: block;
+    margin: 0 0.25vw;
+}
+.drop-box-holder:hover  .drop-box-menu{
+    min-height: 1vh;
+    visibility: visible;
+    opacity: 1;
+    filter: drop-shadow(0 15px 6px rgba(0, 0, 12, 0.44));
+}

@@ -1,0 +1,202 @@
+@import "fonts/fonts.css";
+@import "drop-menu.css";
+/*  Глобальные переменные   */
+:root {
+    --text-color: #f0f0f0;
+    --accent-text-color: #48b6fd;
+
+    --background-color: #141415;
+    --info-element-color: #2d2d33;
+
+    /* SE - sandbox element */
+    --SE-background-color: #28282c;
+    --accent-SE-background-color: #464650;
+    --SE-border-color: #1b1b1e;
+}
+[data-dark-mode] {
+    --text-color: #121212;
+    --accent-text-color: #48b6fd;
+
+    --background-color: #f3f3f3;
+    --info-element-color: #e4e4e4;
+
+    /* SE - sandbox element */
+    --SE-background-color: #e1e1e1;
+    --accent-SE-background-color: #bababa;
+    --SE-border-color: #d3d3d3;
+}
+
+/*  Модификация тегов   */
+html{
+    scroll-behavior: smooth;
+    font-family: Jost, serif;
+    color: var(--text-color)
+}
+
+a{
+    all: unset;
+}
+a:hover{ color: var(--accent-text-color); }
+
+body{
+    background: var(--background-color);
+
+    margin: 0;
+    padding: 0 0 20vh 0;
+
+    position: relative;
+    z-index: -3;
+}
+/* НАВИГАЦИЯ */
+header{
+    background: var(--info-element-color);
+    /*  Приклеиваем в самый верх */
+    position: sticky;
+    top: 0;
+
+    min-height: 10vh;
+    width: 100%;
+    z-index: 10;
+
+    /*  Выравниваем контент */
+    text-align: center;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 5vw;
+}
+/*  Обнуление базового марджина на элементах хедера */
+header *{
+    margin: 0 0 0 0;
+}
+
+/*  Низ всего и вся */
+footer{
+    background: var(--info-element-color);
+
+    /*  Приклеиваем в самый низ */
+    position: absolute;
+    bottom: 0;
+
+    height: 10vh;
+    width: 100%;
+    z-index: 10;
+
+    /*  Выравниваем контент */
+
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: space-around;
+}
+#background-anim{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -10;
+
+    height: 100%;
+    width: 100%;
+}
+@keyframes climb-rotation {
+    0%{
+        transform: rotate(0);
+    }
+    25%{
+        transform: rotate(15deg);
+    }
+    50%{
+        transform: rotate(0deg);
+    }
+    75%{
+        transform: rotate(-15deg);
+    }
+    100%{
+        transform: rotate(0deg);
+    }
+}
+.background-bugs{
+    position: fixed;
+    width: 15vh;
+    height: 15vh;
+    background-image: url("./resources/bug-thin-svgrepo-com.svg");
+    background-repeat: no-repeat;
+    background-size: 15vh 15vh;
+    animation: climb-rotation .5s linear infinite;
+    transition: top 1.25s linear;
+}
+/*  Песочница */
+#sandbox {
+    z-index: 1;
+
+    margin: 2vh 10vw 0 10vw;
+    width: 80vw;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+/*  классы для держателей контента внутри песочницы */
+.content-holder{
+    max-width: 76vw;
+    margin: 1vh 1vw 1vh 1vw;
+    padding: 1vh 1vw;
+}
+.content-holder *{
+    margin: 0;
+}
+.image-holder{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image-holder img{
+    object-fit: contain;
+    width: 100%;
+}
+/*   life quality удобный класс для красоты   */
+.content-case{
+    background: var(--SE-background-color);
+    border-radius: 10px;
+    --border-width: 5px;
+    padding: calc(1vh - var(--border-width)) calc(1vw - var(--border-width));
+    border: var(--border-width) solid var(--SE-border-color);
+    filter: drop-shadow(5px 5px 6px rgba(0, 0, 12, 0.44));
+}
+.text-holder{
+    max-width: 80%;
+}
+.content-anchor{
+    margin-top: 3vh;
+    width: 100%;
+    scroll-margin-top: 15vh;
+}
+.content-anchor:hover{
+    background: var(--accent-SE-background-color);
+}
+
+.invisible-text{
+    text-align: center;
+    vertical-align: middle;
+    opacity: 100%;
+    transition: opacity 2s ease;
+}
+
+.invisible-text:hover{
+    opacity: 0;
+}
+/* ДЕБАГ СТИЛИ */
+.test1{
+    width: 100%;
+    min-height: 10vh;
+}
+.test2{
+    width: 70%;
+    min-height: 25vh;
+}
+.test3{
+    width: 20%;
+    min-height: 7vh;
+}
